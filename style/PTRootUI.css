@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'PT Root UI';
+    src: local('PT Root UI Regular'), local('PT-Root-UI-Regular'),
+        url('../fonts/PTRootUI/PTRootUI-Regular.woff2') format('woff2'),
+        url('../fonts/PTRootUI/PTRootUI-Regular.woff') format('woff'),
+        url('../fonts/PTRootUI/PTRootUI-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
